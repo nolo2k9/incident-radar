@@ -4,3 +4,4 @@ venv/
 .env
 .idea
 .idea/
+.DS_Store
