@@ -106,8 +106,6 @@ def group_issues_into_incidents(issues):
 
         inc["likely_cause"] = cause
         inc["next_actions"] = actions
-
-        inc["likely_cause"] = cause
         inc["summary"] = f"{inc['workload']} is experiencing issues: {', '.join(unique_issues)}"
 
         results.append(inc)
