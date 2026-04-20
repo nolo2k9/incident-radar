@@ -1,2 +1,4 @@
 xvenv/
 venv/
+venv/
+.env
