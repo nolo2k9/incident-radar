@@ -2,3 +2,5 @@ xvenv/
 venv/
 venv/
 .env
+.idea
+.idea/
